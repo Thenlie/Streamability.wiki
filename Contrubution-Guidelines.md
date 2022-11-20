@@ -12,11 +12,22 @@ This will build and run the application in watch mode automatically. This means 
 
 If you would like to see a deployed version of your work, push your branch to remote. Vercel will automatically deploy that branch in a test site. 
 
+## Branching Strategy 🌲
+
+When creating branches, be sure to use the proper naming convention. Each item should by hyphen separated and lowercase.
+
+1. Issue number. If no issue, `NA-0`
+2. Issue type. If no issue, pick the most suitable type. 
+3. Description.
+
+Example:
+```
+13-feat-show-card
+```
+
 ## Git Workflow 🧬
 
 Streamability V2 is attempting to have a linear commit history on `main` as well as `develop`. You can read more about the benefits of linear commit histories [here](https://www.bitsnbites.eu/a-tidy-linear-git-history/#:~:text=A%20linear%20history%20is%20simply,branches%20with%20independent%20commit%20histories.). 
-
-
 
 Creating and pushing a new feature branch is quite simple. Follow the steps below:
 
@@ -54,19 +65,6 @@ git rebase -i HEAD~2
 git push -f origin branch-name
 ```
 > NOTE: `HEAD~2` would pick the current HEAD and on commit previous for the rebase. Change this number as needed depending on the number of commits you have. You can read more about rebasing [here](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase).
-
-## Branching Strategy 🌲
-
-When creating branches, be sure to use the proper naming convention. Each item should by hyphen separated and lowercase.
-
-1. Issue number. If no issue, `NA-0`
-2. Issue type. If no issue, pick the most suitable type. 
-3. Description.
-
-Example:
-```
-13-feat-show-card
-```
 
 ## Code Quality 🧼
 
