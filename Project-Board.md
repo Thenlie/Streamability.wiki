@@ -2,7 +2,7 @@ This project contains a GitHub [project board](https://github.com/users/Thenlie/
 
 > Please note: This board is currently private. Please reach out to a developer for an invite.
 
-## Ticket Types
+# Ticket Types
 
 Each ticket name will be prefixed with an emoji. This emoji represents they type of ticket. Below is a list of all types:
 
@@ -13,7 +13,7 @@ Each ticket name will be prefixed with an emoji. This emoji represents they type
 | 🐞          | Bug | A bug or issue with the code. | `bug` |
 | 🎨          | Design | A new design request. This will involve Figma or other mockup work, no coding. | N/A |
 
-## Buckets
+# Buckets
 
 Each column in the project board is considered a "bucket". A full list of these buckets and information about them can be found in the table  below.
 
