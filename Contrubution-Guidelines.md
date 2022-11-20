@@ -26,6 +26,7 @@ npm install
 ```s
 npm run setup
 ```
+This should be everything you need to move on to the usage instructions!
 
 # Usage 🧑‍💻
 
