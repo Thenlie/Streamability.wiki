@@ -12,7 +12,7 @@ This will build and run the application in watch mode automatically. This means 
 
 If you would like to see a deployed version of your work, push your branch to remote. Vercel will automatically deploy that branch in a test site. 
 
-## Branching Strategy 🌲
+# Branching Strategy 🌲
 
 When creating branches, be sure to use the proper naming convention. Each item should by hyphen separated and lowercase.
 
