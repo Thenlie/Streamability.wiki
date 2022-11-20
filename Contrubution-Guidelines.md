@@ -1,8 +1,8 @@
-## Contributing 👥
+# Contributing 👥
 
 Streamability is very open to contributions! If you have a feature request, or bug report, please open an [issue](https://github.com/Thenlie/Streamability/issues) with the applicable tag. If you would like to simply create a feature, [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks) the repository and add in your changes. Then submit a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) which will be reviewed and eventually merged if it meets all contribution requirements. 
 
-## Usage 🧑‍💻
+# Usage 🧑‍💻
 
 To run the development server, use the command:
 ```s
@@ -25,7 +25,7 @@ Example:
 13-feat-show-card
 ```
 
-## Git Workflow 🧬
+# Git Workflow 🧬
 
 Streamability V2 is attempting to have a linear commit history on `main` as well as `develop`. You can read more about the benefits of linear commit histories [here](https://www.bitsnbites.eu/a-tidy-linear-git-history/#:~:text=A%20linear%20history%20is%20simply,branches%20with%20independent%20commit%20histories.). 
 
@@ -66,9 +66,9 @@ git push -f origin branch-name
 ```
 > NOTE: `HEAD~2` would pick the current HEAD and on commit previous for the rebase. Change this number as needed depending on the number of commits you have. You can read more about rebasing [here](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase).
 
-## Code Quality 🧼
+# Code Quality 🧼
 
-### ES Lint
+## ES Lint
 
 In order to make it easier for lots of people to contribute to the project, we want to maintain a high standard of code. To help achieve this, [ES Lint](https://eslint.org/) has been set up in the project. It has also been added to an automation that will run on each PR. Your PR will be blocked if the lint check fails, so be sure not run lint check locally before pushing. To do this, use the commands below.
 
@@ -81,7 +81,7 @@ Run lint check and fix any errors it can:
 npm run lint-fix
 ```
 
-### TypeScript
+## TypeScript
 
 The easiest way to check for typescript issues is to run the command `npm run watch`. This will run the TypeScript compiler in watch mode so errors and warning will automatically update on save. 
 
@@ -89,7 +89,7 @@ ES Lint will throw warnings for implicit use of the `any` type. This should be a
 
 TypeScript also has a standardized comment syntax that should be followed for primary components/functions.
 
-### Comments
+## Comments
 
 Comments should generally not be left in the code. If they do need to exist, please use an environment flag. 
 ```
@@ -97,7 +97,7 @@ import.meta.env.DEV
 ```
 > NOTE: Switch out `DEV` with `PROD` if you need something to only work in production
 
-## Testing 🧪
+# Testing 🧪
 
 This project features a Vitest testing suite. All tests will need to pass in order for PR's to main or develop to be unblocked. You can run these tests locally with the command below:
 ```s
