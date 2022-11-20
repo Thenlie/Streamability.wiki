@@ -2,13 +2,30 @@
 
 Streamability is very open to contributions! If you have a feature request, or bug report, please open an [issue](https://github.com/Thenlie/Streamability/issues) with the applicable tag. If you would like to simply create a feature, [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks) the repository and add in your changes. Then submit a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) which will be reviewed and eventually merged if it meets all contribution requirements. 
 
-# Installation 💾
+## Project Set Up 🏗️
 
-- Clone the project
+Use the steps below to clone the repository and get the project running on your local machine.
 
-- `npm install`
-- `npm setup`
+1. Navigate to the develop branch of the repository and click the green "Code" button. Then copy the repository URL with the method of your choosing. We suggest SSH which can be setup be following [these docs](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
 
+2. Go to your terminal program of choice and navigate the the folder you want the project to live in. Then run the command below to clone the repository:
+
+```s
+git clone <repository_url>
+```
+
+![image](https://user-images.githubusercontent.com/41388783/199371149-b3154e01-59e6-45e7-8a96-319ef9f7552a.png)
+
+4. Now that the repository is cloned you can navigate into it with the command `cd <project_name>`.
+
+5. Once you are in the project you will need to install the node modules with the command:
+```s
+npm install
+```
+6. Finally, you need to run the set up command:
+```s
+npm run setup
+```
 
 # Usage 🧑‍💻
 
@@ -100,7 +117,7 @@ TypeScript also has a standardized comment syntax that should be followed for pr
 ## Comments
 
 Comments should generally not be left in the code. If they do need to exist, please use an environment flag. 
-```
+```ts
 import.meta.env.DEV
 ```
 > NOTE: Switch out `DEV` with `PROD` if you need something to only work in production
