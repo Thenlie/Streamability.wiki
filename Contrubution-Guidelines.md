@@ -76,7 +76,7 @@ npm run lint
 git add -A
 git commit -m "descriptive message"
 ```
-> One common issue when learning to work with linear histories is avoiding merge commits. As an example, if you are on `feature` and another developer merges a pull request to `develop`, using the command `git merge develop` will create a merge commit on the feature branch log. Assuming the code added to develop is unrelated to the feature,this is an unnecessary commit on the feature branch. To avoid this, `git rebase develop` should be used instead.
+> One common issue when learning to work with linear histories is avoiding merge commits. As an example, if you are on `feature` and another developer merges a pull request to `develop`, using the command `git merge develop` will create a merge commit on the feature branch log. Assuming the code added to develop is unrelated to the feature,this is an unnecessary commit on the feature branch. To avoid this, `git rebase develop` should be used instead. ![image](https://user-images.githubusercontent.com/41388783/204116762-69e1f83a-c55b-4bf3-8dcc-d3f7165d54ad.png)
 
 4. Push your branch to the remote repository
 ```s
@@ -91,6 +91,8 @@ git rebase -i HEAD~2
 git push -f origin branch-name
 ```
 > NOTE: `HEAD~2` would pick the current HEAD and on commit previous for the rebase. Change this number as needed depending on the number of commits you have. You can read more about rebasing [here](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase).
+
+![image](https://user-images.githubusercontent.com/41388783/204116741-d526eaa5-1165-40ef-b258-a29c0d9a3139.png)
 
 # Code Quality 🧼
 
