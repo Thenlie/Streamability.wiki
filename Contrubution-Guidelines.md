@@ -135,3 +135,7 @@ To run the tests in watch mode, use this command:
 ```s
 npm test -- -w
 ```
+To run a single test:
+```s
+npm test <test-name>
+```
