@@ -117,9 +117,9 @@ ES Lint will throw warnings for implicit use of the `any` type. This should be a
 
 TypeScript also has a standardized comment syntax that should be followed for primary components/functions.
 
-## Comments
+## Logs
 
-Comments should generally not be left in the code. If they do need to exist, please use an environment flag. 
+Console logs should generally not be left in the code. If they do need to exist, please use an environment flag. 
 ```ts
 import.meta.env.DEV
 ```
