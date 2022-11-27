@@ -5,3 +5,9 @@ Streamability is a collaborative and responsive application made to display wher
 # About
 
 This wiki is intended for developer of Streamability. The purpose is to make it as easy as possible for new devs to contribute to a collaborative project. Be sure to read through this wiki before making PRs to the project and let us know if we can improve the information here!
+
+# FAQ
+
+- How do I disable the vercel email notifications?
+
+> https://github.com/orgs/vercel/discussions/36
