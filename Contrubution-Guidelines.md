@@ -22,11 +22,11 @@ git clone <repository_url>
 ```s
 npm install
 ```
-6. Finally, you need to run the set up command:
+6. Next, you need to run the set up command:
 ```s
 npm run setup
 ```
-This should be everything you need to move on to the usage instructions!
+7. The last thing to do is create a `.env` file in the root of the project. You can use the `.env.template` for the general structure of the file. Please reach out to one of the developers for the actual keys.
 
 # Usage 🧑‍💻
 
