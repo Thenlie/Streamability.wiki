@@ -64,7 +64,7 @@ git pull origin develop
 
 2. Create a new feature branch using the proper naming convention.
 ```s
-git checkout -b <"issue-num"-"issue-type"-"branch-name">
+git checkout -b "issue-num"-"issue-type"-"branch-name"
 ```
 > NOTE: If you do not have an issue number or type, `NA-0`, should be used instead followed by the branch name.
 > 
