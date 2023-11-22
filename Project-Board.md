@@ -1,8 +1,6 @@
-This project contains a GitHub [project board](https://github.com/users/Thenlie/projects/4/views/1) that is designed to make it as easy as possible for people to find issues they are capable of solving. Below you will find more in depth information about how this board works and how you can use it to contribute! 
+This project contains GitHub [project boards](https://github.com/Thenlie/Streamability/projects?query=is%3Aopen) that are designed to make it as easy as possible for people to find issues they are capable of solving. Below you will find more in depth information about how these boards work and how you can use them to contribute! 
 
-> Please note: This board is currently private. Please reach out to a developer for an invite.
-
-# Ticket Types
+## Ticket Types
 
 Each ticket name will be prefixed with an emoji. This emoji represents they type of ticket. Below is a list of all types:
 
@@ -17,7 +15,7 @@ Each ticket name will be prefixed with an emoji. This emoji represents they type
 | 🔐          | Security | Security risk or vulnerability | `sec` |
 | 🎨          | Design | A new design request. This will involve Figma or other mockup work, no coding. | N/A |
 
-# Buckets
+## Buckets
 
 Each column in the project board is considered a "bucket". A full list of these buckets and information about them can be found in the table  below.
 
