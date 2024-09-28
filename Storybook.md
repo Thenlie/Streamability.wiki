@@ -1,4 +1,4 @@
-The storybook app allows developers to view and develop components in isolation. In addition to this it creates internal documentation on our component library. It does the majority of this automatically. All the developer needs to do is create a .stories.ts file and import their component.
+The storybook app allows developers to view and develop components in isolation. In addition to this it creates internal documentation on our component library. It does the majority of this automatically. All the developer needs to do is create a `.stories.ts` file and import their component.
 
 ## Running Storybook 📖
 
