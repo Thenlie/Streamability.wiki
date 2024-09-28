@@ -1,5 +1,3 @@
-# Supabase 💾
-
 [Supabase](https://supabase.com/) is a Postgres database and database API used on the Streamability project. This is cloud based for production and run on in a docker container for local development. This document is intended to help developers setup and use the local supabase instance.
 
 ## Setup 🏗
